@@ -1,0 +1,1 @@
+{ "topics": [{ "id": "food", "title": "Comer", "title_en": "Food", "scenarios": [{ "level": "A1", "goal": "Order a coffee.", "partner_role": "server", "twist": "There is no milk.", "words": ["un café", "la cuenta"] }] }] }

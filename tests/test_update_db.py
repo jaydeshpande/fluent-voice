@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Smoke test for .claude/hooks/update-db.py.
+Smoke test for scripts/update-db.py.
 
 Runs the script against a fresh fixture DB in a temp dir, feeds it a sample
 session report, and asserts schema invariants on the output files.
@@ -19,7 +19,7 @@ import unittest
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-SCRIPT = REPO_ROOT / ".claude" / "hooks" / "update-db.py"
+SCRIPT = REPO_ROOT / "scripts" / "update-db.py"
 
 
 def make_fixtures(data_dir: Path):
@@ -159,6 +159,7 @@ class UpdateDbSmokeTest(unittest.TestCase):
             [sys.executable, str(SCRIPT)],
             input=json.dumps(payload).encode(),
             cwd=str(self.tmp),
+            env=dict(os.environ, FLUENT_DATA_DIR=str(self.tmp / "data")),
             capture_output=True,
         )
         return proc
@@ -229,6 +230,7 @@ class UpdateDbSmokeTest(unittest.TestCase):
             [sys.executable, str(SCRIPT), json.dumps(SESSION_PAYLOAD)],
             stdin=subprocess.DEVNULL,
             cwd=str(self.tmp),
+            env=dict(os.environ, FLUENT_DATA_DIR=str(self.tmp / "data")),
             capture_output=True,
         )
         self.assertEqual(proc.returncode, 0,
@@ -243,6 +245,7 @@ class UpdateDbSmokeTest(unittest.TestCase):
             [sys.executable, str(SCRIPT), "{not json"],
             stdin=subprocess.DEVNULL,
             cwd=str(self.tmp),
+            env=dict(os.environ, FLUENT_DATA_DIR=str(self.tmp / "data")),
             capture_output=True,
         )
         self.assertEqual(proc.returncode, 1)
@@ -398,7 +401,7 @@ class UpdateDbSmokeTest(unittest.TestCase):
         payload = dict(SESSION_PAYLOAD)
         payload["session_id"] = "session-301"
         payload["session_notes"] = "過去形と冠詞のリベンジ成功"
-        env = dict(os.environ, LC_ALL="C", LANG="C")
+        env = dict(os.environ, LC_ALL="C", LANG="C", FLUENT_DATA_DIR=str(self.tmp / "data"))
         env.pop("PYTHONUTF8", None)
         env.pop("PYTHONIOENCODING", None)
         proc = subprocess.run(

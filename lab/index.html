@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Sound lab</title>
+<link rel="stylesheet" href="lab.css">
+</head>
+<body>
+<header>
+  <h1>Sound lab <span id="lang"></span></h1>
+  <label>Level <select id="level"><option>A1</option><option>A2</option><option>B1</option><option>B2</option></select></label>
+</header>
+<nav role="tablist" aria-label="Practice">
+  <button role="tab" id="t-listen" aria-controls="listen">Listen</button>
+  <button role="tab" id="t-say" aria-controls="say">Say</button>
+  <button role="tab" id="t-talk" aria-controls="talk">Talk</button>
+  <button role="tab" id="t-video" aria-controls="video">Video</button>
+  <button role="tab" id="t-finish" aria-controls="finish">Finish</button>
+</nav>
+<p id="problem" role="alert" hidden></p>
+<main>
+  <section id="listen" role="tabpanel" aria-labelledby="t-listen">
+    <div class="picker"><label>Sound <select id="sound"></select></label></div>
+    <p class="tip" id="tip"></p>
+    <div id="ear">
+      <p class="lead">Which word do you hear?</p>
+      <button id="play" class="big">Play</button>
+      <div class="choices" id="choices"></div>
+      <p id="verdict" aria-live="polite"></p>
+      <p class="quiet"><span id="count"></span> <span id="voice"></span></p>
+      <button id="next" hidden>Next</button>
+    </div>
+    <p id="say-only" hidden>This one is about speaking, not telling two words apart. Practise it under Say.</p>
+  </section>
+
+  <section id="say" role="tabpanel" aria-labelledby="t-say" hidden>
+    <div class="picker"><label>Sound <select id="sound2"></select></label></div>
+    <p class="tip" id="tip2"></p>
+    <p class="phrase" id="phrase"></p>
+    <div class="row">
+      <button id="model">Hear a model</button>
+      <button id="rec" class="record">Record</button>
+      <button id="mine" disabled>Hear yourself</button>
+    </div>
+    <p id="model-note" class="quiet"></p>
+    <div id="rate" hidden>
+      <p>Compare the two. You decide: the lab does not grade you.</p>
+      <div class="row"><button data-ok="1">Close</button><button data-ok="0">Not yet</button></div>
+    </div>
+    <p class="quiet" id="say-count"></p>
+  </section>
+
+  <section id="talk" role="tabpanel" aria-labelledby="t-talk" hidden>
+    <p class="lead">Talk without stopping. Tell the same story again with less time.</p>
+    <div class="row" id="lengths">
+      <button data-s="240">4 min</button><button data-s="180">3 min</button><button data-s="120">2 min</button><button data-s="90">90 s</button>
+    </div>
+    <p class="clock" id="clock" aria-live="off">0:00</p>
+    <div class="row"><button id="talk-stop" disabled>Stop</button><button id="talk-play" disabled>Hear it</button><a id="talk-save" class="button" hidden download="my-talk.webm">Save recording</a></div>
+    <table id="talks" hidden><thead><tr><th>Try</th><th>Length</th><th>Pauses over 1 s</th><th>Share of time speaking</th></tr></thead><tbody></tbody></table>
+    <p class="quiet">Pauses are measured from loudness, so a noisy room makes them unreliable.</p>
+  </section>
+
+  <section id="video" role="tabpanel" aria-labelledby="t-video" hidden>
+    <div class="picker"><label>Clip <select id="module"></select></label></div>
+    <div id="player"></div>
+    <p id="clip-note" class="quiet"></p>
+    <ol id="steps">
+      <li><b>Predict.</b> Read the title and say aloud what you expect to hear.</li>
+      <li><b>Watch without captions.</b> Say the main idea in two sentences.</li>
+      <li><b>Watch with captions in the language you are learning.</b> Collect up to five phrases.</li>
+      <li><b>Shadow.</b> Put headphones on, imitate four to six lines, then listen back.</li>
+      <li><b>Retell.</b> Talk for 90 seconds using three of your phrases.</li>
+    </ol>
+    <label class="block">Phrases you collected, one per line<textarea id="phrases" rows="5"></textarea></label>
+    <div class="row"><button id="shadow" class="record">Record</button><button id="shadow-play" disabled>Hear yourself</button></div>
+  </section>
+
+  <section id="finish" role="tabpanel" aria-labelledby="t-finish" hidden>
+    <p class="lead" id="sum"></p>
+    <button id="save" class="big">Save to my progress</button>
+    <p id="saved" aria-live="polite"></p>
+    <details id="copy-box"><summary>Copy the summary instead</summary>
+      <p>Paste this into Claude and say "import this session".</p>
+      <textarea id="block" rows="12" readonly></textarea>
+      <button id="copy">Copy</button>
+    </details>
+    <p class="quiet">Your recordings stay in this tab and disappear when you close it.</p>
+  </section>
+</main>
+<script src="lab.js"></script>
+</body>
+</html>

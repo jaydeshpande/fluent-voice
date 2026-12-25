@@ -1,0 +1,7 @@
+{
+  "default_order": ["r_rr", "s_th"],
+  "contrasts": [
+    { "id": "r_rr", "title": "pero / perro", "symbols": ["ɾ", "r"], "level": "A1", "kind": "swap", "tip": "One tap for pero, a roll for perro.", "pairs": [["pero", "perro"], ["caro", "carro"]], "sentences": [{ "level": "A1", "text": "El perro es caro." }] },
+    { "id": "s_th", "title": "casa / caza", "symbols": ["s", "θ"], "level": "A1", "kind": "swap", "tip": "In most of Spain, z sounds like th in think.", "pairs": [["casa", "caza"], ["coser", "cocer"]], "sentences": [{ "level": "A1", "text": "Mi casa está en la plaza." }] }
+  ]
+}

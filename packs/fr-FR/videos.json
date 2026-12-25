@@ -1,0 +1,143 @@
+{
+ "note": "Links only: nothing is copied or downloaded. Titles were found through web search in December 2026. No teacher has reviewed these yet, so check the clip suits the learner before building on it.",
+ "modules": [
+  {
+   "id": "greetings",
+   "topic": "social",
+   "level": "A1",
+   "kind": "site",
+   "title": "Première classe: les salutations",
+   "url": "https://apprendre.tv5monde.com/fr/exercices/premiere-classe",
+   "by": "TV5MONDE",
+   "transcript": "on the page",
+   "reviewed_by_teacher": false
+  },
+  {
+   "id": "meals",
+   "topic": "food",
+   "level": "A1",
+   "kind": "site",
+   "title": "Première classe: les repas",
+   "url": "https://apprendre.tv5monde.com/fr/exercices/premiere-classe",
+   "by": "TV5MONDE",
+   "transcript": "on the page",
+   "reviewed_by_teacher": false
+  },
+  {
+   "id": "housing",
+   "topic": "home",
+   "level": "A1",
+   "kind": "site",
+   "title": "Première classe: le logement",
+   "url": "https://apprendre.tv5monde.com/fr/exercices/premiere-classe",
+   "by": "TV5MONDE",
+   "transcript": "on the page",
+   "reviewed_by_teacher": false
+  },
+  {
+   "id": "doctor",
+   "topic": "health",
+   "level": "A1",
+   "kind": "site",
+   "title": "Chez le médecin",
+   "url": "https://apprendre.tv5monde.com/fr/exercices/a1-debutant/chez-le-medecin",
+   "by": "TV5MONDE",
+   "transcript": "on the page",
+   "reviewed_by_teacher": false
+  },
+  {
+   "id": "vegetables",
+   "topic": "food",
+   "level": "A1",
+   "kind": "youtube",
+   "title": "Buying vegetables with Marie",
+   "url": "https://www.youtube.com/watch?v=sNgzM6g31bw",
+   "by": "YouTube",
+   "transcript": "captions, unchecked",
+   "reviewed_by_teacher": false
+  },
+  {
+   "id": "paris-street",
+   "topic": "leisure",
+   "level": "A2",
+   "kind": "youtube",
+   "title": "Easy French 1: à Paris !",
+   "url": "https://www.youtube.com/watch?v=bb4zvZdrMz4",
+   "by": "Easy French",
+   "transcript": "French and English subtitles in the picture",
+   "reviewed_by_teacher": false
+  },
+  {
+   "id": "pharmacy",
+   "topic": "health",
+   "level": "A2",
+   "kind": "youtube",
+   "title": "À la pharmacie",
+   "url": "https://www.youtube.com/watch?v=BhETfFZm0Vk",
+   "by": "YouTube",
+   "transcript": "captions, unchecked",
+   "reviewed_by_teacher": false
+  },
+  {
+   "id": "station",
+   "topic": "transport",
+   "level": "A2",
+   "kind": "youtube",
+   "title": "At the train station",
+   "url": "https://www.youtube.com/watch?v=TWOe3ITcTN0",
+   "by": "YouTube",
+   "transcript": "captions, unchecked",
+   "reviewed_by_teacher": false
+  },
+  {
+   "id": "paris-flat",
+   "topic": "home",
+   "level": "B1",
+   "kind": "audio",
+   "title": "Trouver un appart à Paris",
+   "url": "https://www.easyfrench.fm/88",
+   "by": "Easy French podcast",
+   "transcript": "on the page",
+   "reviewed_by_teacher": false
+  },
+  {
+   "id": "metro",
+   "topic": "transport",
+   "level": "B1",
+   "kind": "audio",
+   "title": "Le métro parisien",
+   "url": "https://www.easyfrench.fm/95",
+   "by": "Easy French podcast",
+   "transcript": "on the page",
+   "reviewed_by_teacher": false
+  },
+  {
+   "id": "flea-markets",
+   "topic": "leisure",
+   "level": "B1",
+   "kind": "audio",
+   "title": "Les brocantes",
+   "url": "https://www.easyfrench.fm/211",
+   "by": "Easy French podcast",
+   "transcript": "on the page",
+   "reviewed_by_teacher": false
+  },
+  {
+   "id": "protests",
+   "topic": "leisure",
+   "level": "B2",
+   "kind": "audio",
+   "title": "Les manifestations en France",
+   "url": "https://www.easyfrench.fm/210",
+   "by": "Easy French podcast",
+   "transcript": "on the page",
+   "reviewed_by_teacher": false
+  }
+ ],
+ "find_more": [
+  "TV5MONDE Apprendre (A1-B2, transcript on every video)",
+  "innerFrench (B1-B2, France)",
+  "Français avec Pierre (A2-B2, France)",
+  "Easy French (A2-B1, street interviews; choose the ones filmed in France)"
+ ]
+}

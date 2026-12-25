@@ -1,0 +1,448 @@
+{
+ "source_note": "Themes chosen to match daily-life topics in French integration teaching (portail FLI) and TV5MONDE Première classe.",
+ "topics": [
+  {
+   "id": "food",
+   "title": "Manger et faire les courses",
+   "title_en": "Food and markets",
+   "scenarios": [
+    {
+     "level": "A1",
+     "goal": "Order a drink and something to eat in a café, then ask for the bill.",
+     "partner_role": "café server",
+     "twist": "The croissants are sold out.",
+     "words": [
+      "un café",
+      "l'addition",
+      "je voudrais",
+      "sur place",
+      "à emporter"
+     ]
+    },
+    {
+     "level": "A2",
+     "goal": "Buy fruit, cheese and bread at the market for four people.",
+     "partner_role": "market stallholder",
+     "twist": "You only have a 50-euro note and the stall takes no cards.",
+     "words": [
+      "un kilo de",
+      "une tranche",
+      "mûr",
+      "la monnaie",
+      "ça fait combien"
+     ]
+    },
+    {
+     "level": "B1",
+     "goal": "Send back a wrong dish politely and agree on a solution.",
+     "partner_role": "restaurant server",
+     "twist": "The kitchen is closing in ten minutes.",
+     "words": [
+      "j'avais commandé",
+      "il y a une erreur",
+      "remplacer",
+      "rembourser"
+     ]
+    },
+    {
+     "level": "B2",
+     "goal": "Argue whether people should buy from local shops or supermarkets.",
+     "partner_role": "neighbour who does everything at the supermarket",
+     "twist": "Your neighbour says local shops are only for the rich.",
+     "words": [
+      "le pouvoir d'achat",
+      "les circuits courts",
+      "de proximité",
+      "en revanche"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "home",
+   "title": "Se loger",
+   "title_en": "Home",
+   "scenarios": [
+    {
+     "level": "A1",
+     "goal": "Describe your home: rooms, size, what is near it.",
+     "partner_role": "new classmate",
+     "twist": "They ask what you do not like about it.",
+     "words": [
+      "la chambre",
+      "la cuisine",
+      "au premier étage",
+      "à côté de"
+     ]
+    },
+    {
+     "level": "A2",
+     "goal": "Call about a flat to rent and arrange a visit.",
+     "partner_role": "letting agent",
+     "twist": "The time offered does not suit you.",
+     "words": [
+      "le loyer",
+      "les charges",
+      "meublé",
+      "visiter",
+      "disponible"
+     ]
+    },
+    {
+     "level": "B1",
+     "goal": "Call the landlord about a leak and get a date for the repair.",
+     "partner_role": "busy landlord",
+     "twist": "The landlord says it is your responsibility.",
+     "words": [
+      "une fuite",
+      "le plombier",
+      "l'assurance",
+      "dès que possible"
+     ]
+    },
+    {
+     "level": "B2",
+     "goal": "Defend living in the city centre, or in the country.",
+     "partner_role": "friend who has just moved the other way",
+     "twist": "Your friend brings up remote work.",
+     "words": [
+      "la qualité de vie",
+      "les transports en commun",
+      "isolé",
+      "quitte à"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "title": "Se soigner",
+   "title_en": "Health",
+   "scenarios": [
+    {
+     "level": "A1",
+     "goal": "Tell a pharmacist what hurts and understand simple instructions.",
+     "partner_role": "pharmacist",
+     "twist": "The pharmacist asks since when.",
+     "words": [
+      "j'ai mal à",
+      "la tête",
+      "la gorge",
+      "depuis"
+     ]
+    },
+    {
+     "level": "A2",
+     "goal": "Book a doctor's appointment by phone.",
+     "partner_role": "doctor's receptionist",
+     "twist": "There is nothing free before next week.",
+     "words": [
+      "prendre rendez-vous",
+      "c'est urgent",
+      "la carte Vitale",
+      "un créneau"
+     ]
+    },
+    {
+     "level": "B1",
+     "goal": "Explain to a doctor what happened, when, and what you have already tried.",
+     "partner_role": "doctor",
+     "twist": "The doctor asks about your sports and work.",
+     "words": [
+      "je me suis fait mal",
+      "ça s'est aggravé",
+      "une ordonnance",
+      "un arrêt de travail"
+     ]
+    },
+    {
+     "level": "B2",
+     "goal": "Discuss why some rural areas lack doctors and what could be done.",
+     "partner_role": "village mayor",
+     "twist": "The mayor asks whether doctors should be forced to settle there.",
+     "words": [
+      "un désert médical",
+      "inciter",
+      "contraindre",
+      "la prise en charge"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "transport",
+   "title": "Se déplacer",
+   "title_en": "Getting around",
+   "scenarios": [
+    {
+     "level": "A1",
+     "goal": "Ask the way to the station and buy a metro ticket.",
+     "partner_role": "passer-by, then ticket clerk",
+     "twist": "The nearest station is closed.",
+     "words": [
+      "tout droit",
+      "à gauche",
+      "un ticket",
+      "la ligne"
+     ]
+    },
+    {
+     "level": "A2",
+     "goal": "Buy a train ticket and choose between two trains.",
+     "partner_role": "ticket clerk",
+     "twist": "The cheaper train has a change.",
+     "words": [
+      "un aller-retour",
+      "une correspondance",
+      "le quai",
+      "moins cher"
+     ]
+    },
+    {
+     "level": "B1",
+     "goal": "Rearrange your trip after your train is cancelled by a strike.",
+     "partner_role": "station information desk",
+     "twist": "The next train is full.",
+     "words": [
+      "la grève",
+      "annulé",
+      "échanger",
+      "un remboursement"
+     ]
+    },
+    {
+     "level": "B2",
+     "goal": "Argue for or against banning cars in city centres.",
+     "partner_role": "shopkeeper worried about losing customers",
+     "twist": "The shopkeeper mentions older customers.",
+     "words": [
+      "la pollution",
+      "piétonnier",
+      "les commerçants",
+      "à condition que"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "services",
+   "title": "Les démarches",
+   "title_en": "Services and paperwork",
+   "scenarios": [
+    {
+     "level": "A1",
+     "goal": "Spell your name, give your address and phone number at a counter.",
+     "partner_role": "town hall clerk",
+     "twist": "The clerk writes your name wrongly.",
+     "words": [
+      "ça s'écrit",
+      "le code postal",
+      "la rue",
+      "mon numéro"
+     ]
+    },
+    {
+     "level": "A2",
+     "goal": "Send a parcel at the post office.",
+     "partner_role": "post office clerk",
+     "twist": "They need a customs form.",
+     "words": [
+      "un colis",
+      "peser",
+      "recommandé",
+      "remplir"
+     ]
+    },
+    {
+     "level": "B1",
+     "goal": "Find out which document is missing from your file and how to get it.",
+     "partner_role": "government office clerk",
+     "twist": "The clerk wants the original, not a copy.",
+     "words": [
+      "le dossier",
+      "un justificatif de domicile",
+      "il manque",
+      "un délai"
+     ]
+    },
+    {
+     "level": "B2",
+     "goal": "Contest a decision firmly and politely, and get the next step in writing.",
+     "partner_role": "customer service manager",
+     "twist": "The manager says the deadline has passed.",
+     "words": [
+      "contester",
+      "un recours",
+      "conformément à",
+      "je tiens à préciser"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "social",
+   "title": "La vie sociale",
+   "title_en": "Social life",
+   "scenarios": [
+    {
+     "level": "A1",
+     "goal": "Greet a neighbour and introduce yourself.",
+     "partner_role": "neighbour on the stairs",
+     "twist": "They ask how long you are staying.",
+     "words": [
+      "enchanté",
+      "j'habite ici depuis",
+      "bonne journée",
+      "vous venez d'où"
+     ]
+    },
+    {
+     "level": "A2",
+     "goal": "Accept or turn down an invitation, and suggest another day.",
+     "partner_role": "colleague",
+     "twist": "They ask you to bring something.",
+     "words": [
+      "ça te dit de",
+      "avec plaisir",
+      "je ne suis pas libre",
+      "apporter"
+     ]
+    },
+    {
+     "level": "B1",
+     "goal": "Tell a funny or annoying story from your week over an apéritif.",
+     "partner_role": "friend who keeps interrupting",
+     "twist": "Your friend does not believe one detail.",
+     "words": [
+      "figure-toi que",
+      "tout à coup",
+      "du coup",
+      "finalement"
+     ]
+    },
+    {
+     "level": "B2",
+     "goal": "Disagree at dinner about an everyday subject without offending anyone.",
+     "partner_role": "outspoken guest",
+     "twist": "Another guest takes it personally.",
+     "words": [
+      "je ne suis pas tout à fait d'accord",
+      "cela dit",
+      "il ne s'agit pas de",
+      "nuancer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "work",
+   "title": "Travailler et étudier",
+   "title_en": "Work and school",
+   "scenarios": [
+    {
+     "level": "A1",
+     "goal": "Say what you do, where and when.",
+     "partner_role": "person at a party",
+     "twist": "They ask whether you like it.",
+     "words": [
+      "je travaille dans",
+      "je suis étudiant",
+      "le matin",
+      "mon collègue"
+     ]
+    },
+    {
+     "level": "A2",
+     "goal": "Call to say you are ill and will miss work or class.",
+     "partner_role": "manager or school office",
+     "twist": "They need to know when you will be back.",
+     "words": [
+      "malade",
+      "absent",
+      "prévenir",
+      "demain matin"
+     ]
+    },
+    {
+     "level": "B1",
+     "goal": "Do a short job interview.",
+     "partner_role": "interviewer",
+     "twist": "They ask about a difficulty you solved.",
+     "words": [
+      "mon expérience",
+      "être chargé de",
+      "un point fort",
+      "s'adapter"
+     ]
+    },
+    {
+     "level": "B2",
+     "goal": "Debate whether staff should answer messages in the evening.",
+     "partner_role": "colleague who always does",
+     "twist": "Your colleague says clients expect it.",
+     "words": [
+      "le droit à la déconnexion",
+      "la vie privée",
+      "joignable",
+      "sous prétexte que"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leisure",
+   "title": "Loisirs et actualité",
+   "title_en": "Leisure and news",
+   "scenarios": [
+    {
+     "level": "A1",
+     "goal": "Say what you like doing at the weekend.",
+     "partner_role": "classmate",
+     "twist": "They suggest something you dislike.",
+     "words": [
+      "j'aime",
+      "je préfère",
+      "le cinéma",
+      "se promener"
+     ]
+    },
+    {
+     "level": "A2",
+     "goal": "Tell someone about last weekend.",
+     "partner_role": "colleague on Monday morning",
+     "twist": "They ask why you went there.",
+     "words": [
+      "je suis allé",
+      "on a vu",
+      "c'était",
+      "d'abord, ensuite"
+     ]
+    },
+    {
+     "level": "B1",
+     "goal": "Retell a local news story and say what you think of it.",
+     "partner_role": "curious friend",
+     "twist": "Your friend asks what happened next.",
+     "words": [
+      "il paraît que",
+      "selon",
+      "un témoin",
+      "ce qui m'étonne"
+     ]
+    },
+    {
+     "level": "B2",
+     "goal": "Defend a view on shops opening on Sundays.",
+     "partner_role": "shop worker with the opposite view",
+     "twist": "They describe their own Sundays.",
+     "words": [
+      "le repos dominical",
+      "le volontariat",
+      "certes",
+      "au détriment de"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,8 +1,21 @@
 # Changelog
 
-All notable changes to Fluent will be documented in this file.
+## Fluent Voice
 
-## [Unreleased]
+### [0.1.0] - 2026-12-24
+
+First version, forked from Fluent 0.4.0.
+
+- Setup asks current and target level, checks them aloud, and says if the date is realistic.
+- French (France) pack: 12 sound groups, 8 everyday topics with 32 scenarios, 12 linked clips.
+- Sound lab, voice conversations, video modules, timed talks, mock oral exam.
+- Exercise checker, and import of phone sessions.
+- Language packs, with a Spanish test pack. Plan for C1 and C2.
+- Fixed from Fluent: skill level was read from the wrong place; mastery could never fall; mistyped review items vanished silently; script paths did not resolve when installed as a plugin.
+
+---
+
+## Fluent (the original project, up to 0.4.0)
 
 ## [0.4.0] — 2026-11-21
 

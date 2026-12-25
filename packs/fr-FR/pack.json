@@ -1,0 +1,75 @@
+{
+  "id": "fr-FR",
+  "status": "stable",
+  "language": "French",
+  "native_name": "français",
+  "country": "France",
+  "variety_note": "Everyday speech from France. Accents and usage from Québec, Belgium, Switzerland and Africa belong in packs of their own.",
+  "espeak_voice": "fr",
+  "speech_locale": "fr-FR",
+  "voice_setting": "French",
+  "wrap_up_phrase": "on fait le bilan",
+  "pause_phrase": "attends, je réfléchis",
+  "levels": {
+    "ceiling": "B2",
+    "hours_to_reach": { "A1": 120, "A2": 140, "B1": 150, "B2": 200 },
+    "source": "Course hours of one Alliance Française (trivandrum.afindia.org). Self-study may take longer.",
+    "roadmap": ["C1", "C2"]
+  },
+  "exam": {
+    "name": "DELF",
+    "levels": ["A1", "A2", "B1", "B2"],
+    "oral_pass_mark": 15,
+    "oral_max": 25,
+    "note": "15/25 is this plugin's own pass mark. The real exam needs 50/100 overall and at least 5/25 in each part.",
+    "oral": {
+      "A1": "Guided interview about yourself; ask questions from word cards; buy or order something in a role-play. About 5-7 minutes.",
+      "A2": "Short interview; one to two minutes on an everyday subject; a role-play to get something done. About 6-8 minutes.",
+      "B1": "Interview; a role-play with a problem to solve; give an opinion on a short text. About 10-15 minutes, with 10 minutes to prepare.",
+      "B2": "Read a short text, prepare for 30 minutes, then present and defend a position. About 20 minutes."
+    }
+  },
+  "stay_in_language": {
+    "A1": "Short, slow sentences. Repeat once in simpler French, then give the English in a few words.",
+    "A2": "French first. Rephrase before translating. One question per turn.",
+    "B1": "French only during the conversation. Rephrase or give an example instead of translating.",
+    "B2": "French only, at natural speed. Disagree, ask for reasons, bring up a new angle."
+  },
+  "politeness": [
+    "Say bonjour before anything else in a shop, on the phone or to a neighbour. Starting without it sounds rude.",
+    "Use vous with strangers, staff and officials. Wait for « on peut se tutoyer ? » before tu.",
+    "Soften requests: je voudrais, est-ce que je pourrais, ce serait possible de.",
+    "Complain firmly but politely: excusez-moi, je crois qu'il y a une erreur.",
+    "Leave with merci, bonne journée or bonne soirée, au revoir."
+  ],
+  "stock_phrases": {
+    "A1": ["Pardon, vous pouvez répéter ?", "Je ne comprends pas.", "Comment on dit … ?"],
+    "A2": ["Plus lentement, s'il vous plaît.", "Attendez, je cherche le mot.", "C'est une chose pour …"],
+    "B1": ["Je veux dire que …", "Comment expliquer ? C'est un peu comme …", "Si j'ai bien compris, …"],
+    "B2": ["Laissez-moi finir, s'il vous plaît.", "Je vois ce que vous voulez dire, mais …", "Ce que je trouve important, c'est que …", "Autrement dit, …"]
+  },
+  "grammar_by_stage": {
+    "A1": ["être, avoir, aller, faire in the present", "articles and gender", "il y a", "simple questions", "je voudrais"],
+    "A2": ["passé composé with avoir and être", "futur proche", "partitive du, de la, des", "pronouns le, la, lui, y, en in set phrases", "comparisons"],
+    "B1": ["imparfait against passé composé", "conditionnel for advice and polite requests", "relative pronouns qui, que, où, dont", "si + imparfait", "subjonctif after il faut que"],
+    "B2": ["plus-que-parfait and conditionnel passé", "subjonctif after opinion, doubt and bien que", "concession and cause: pourtant, malgré, puisque", "passive and on", "reported speech"]
+  },
+  "clips": {
+    "provider": "Lingua Libre on Wikimedia Commons",
+    "title_pattern": "File:LL-Q150 (fra)-{speaker}-{word}.wav",
+    "speakers": ["WikiLucas00", "LoquaxFR", "Poslovitch", "Lepticed7", "Lyokoï", "Mecanautes", "Jules78120", "Sartus85"],
+    "excluded": { "DSwissK": "Swiss French" },
+    "note": "Files are CC0 or CC BY-SA 4.0 and are streamed, never copied into this plugin. The speakers' home regions still need confirming."
+  },
+  "first_language_hints": {
+    "_note": "Starting guesses only. The spoken check decides.",
+    "English": ["y_u", "eu_o", "nasal_an_on", "r_l"],
+    "Spanish": ["y_u", "v_b", "s_z", "ch_j", "nasal_an_on"],
+    "Hindi": ["y_u", "eu_o", "nasal_an_on", "r_l"],
+    "Marathi": ["y_u", "eu_o", "nasal_an_on", "r_l"],
+    "Arabic": ["y_u", "v_b", "nasal_an_on", "nasal_in_an"],
+    "Mandarin": ["r_l", "nasal_an_on", "s_z", "ch_j"],
+    "German": ["s_z", "ch_j", "nasal_an_on", "nasal_in_an"],
+    "Portuguese": ["y_u", "eu_o", "nasal_in_an"]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "es-ES",
+  "status": "test-only",
+  "language": "Spanish",
+  "native_name": "español",
+  "country": "Spain",
+  "variety_note": "Two sounds and one topic. It proves the core can load a second language; learners cannot select it.",
+  "espeak_voice": "es",
+  "speech_locale": "es-ES",
+  "voice_setting": "Spanish",
+  "wrap_up_phrase": "hacemos balance",
+  "levels": { "ceiling": "A1", "hours_to_reach": { "A1": 100 }, "source": "placeholder for tests" },
+  "exam": { "name": "DELE", "levels": ["A1"], "oral_pass_mark": 15, "oral_max": 25, "oral": {} },
+  "stay_in_language": { "A1": "Short, slow sentences." },
+  "politeness": ["Use usted with strangers when in doubt."],
+  "clips": { "provider": "none", "speakers": [] }
+}

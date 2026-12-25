@@ -1,0 +1,501 @@
+{
+ "default_order": [
+  "y_u",
+  "nasal_an_on",
+  "r_l",
+  "nasal_in_an",
+  "eu_o",
+  "oral_nasal",
+  "s_z",
+  "ch_j",
+  "v_b",
+  "final_consonant",
+  "linking",
+  "rhythm"
+ ],
+ "contrasts": [
+  {
+   "id": "y_u",
+   "title": "tu / tout",
+   "symbols": ["y", "u"],
+   "level": "A1",
+   "kind": "swap",
+   "tip": "For tu, say 'ee' and keep your tongue there while you round your lips tightly. For tout, the tongue pulls back.",
+   "pairs": [
+    ["tu", "tout"],
+    ["rue", "roue"],
+    ["dessus", "dessous"],
+    ["vu", "vous"],
+    ["bu", "bout"],
+    ["lu", "loup"],
+    ["nu", "nous"],
+    ["jus", "joue"],
+    ["su", "sous"]
+   ],
+   "sentences": [
+    {
+     "level": "A1",
+     "text": "Tu habites dans quelle rue ?"
+    },
+    {
+     "level": "A2",
+     "text": "Tu as vu le pull rouge sous la table ?"
+    },
+    {
+     "level": "B1",
+     "text": "Les verres sont au-dessus de l'évier, les casseroles au-dessous."
+    },
+    {
+     "level": "B2",
+     "text": "Plus on discute, plus je doute du résultat."
+    }
+   ],
+   "use": [
+    "rue",
+    "lumineux",
+    "au-dessous",
+    "du sucre",
+    "surtout"
+   ]
+  },
+  {
+   "id": "nasal_an_on",
+   "title": "vent / vont",
+   "symbols": ["ɑ̃", "ɔ̃"],
+   "level": "A1",
+   "kind": "swap",
+   "tip": "Air goes through the nose for both. Open the jaw for vent; round the lips and push them forward for vont. Never pronounce an n.",
+   "pairs": [
+    ["vent", "vont"],
+    ["sans", "son"],
+    ["banc", "bon"],
+    ["temps", "ton"],
+    ["lent", "long"],
+    ["blanc", "blond"],
+    ["rang", "rond"]
+   ],
+   "sentences": [
+    {
+     "level": "A1",
+     "text": "Mon oncle prend le pain blanc."
+    },
+    {
+     "level": "A2",
+     "text": "On attend le train de onze heures trente."
+    },
+    {
+     "level": "B1",
+     "text": "Pendant longtemps, nos parents ont vendu des bonbons au marché."
+    },
+    {
+     "level": "B2",
+     "text": "On prétend souvent que les gens sont plus contents à la campagne."
+    }
+   ],
+   "use": [
+    "maison",
+    "chambre",
+    "content",
+    "longtemps",
+    "restaurant"
+   ]
+  },
+  {
+   "id": "nasal_in_an",
+   "title": "vin / vent",
+   "symbols": ["ɛ̃", "ɑ̃"],
+   "level": "A2",
+   "kind": "swap",
+   "tip": "Smile slightly for vin and keep the tongue forward. Drop the jaw for vent.",
+   "pairs": [
+    ["vin", "vent"],
+    ["bain", "banc"],
+    ["teint", "temps"],
+    ["frein", "franc"],
+    ["lin", "lent"],
+    ["marin", "marrant"]
+   ],
+   "sentences": [
+    {
+     "level": "A1",
+     "text": "Un grand pain, s'il vous plaît."
+    },
+    {
+     "level": "A2",
+     "text": "Le médecin arrive demain à cinq heures."
+    },
+    {
+     "level": "B1",
+     "text": "Mes voisins sont très gentils, mais leur chien est bruyant."
+    },
+    {
+     "level": "B2",
+     "text": "Les commerçants du quartier craignent un changement important."
+    }
+   ],
+   "use": [
+    "demain",
+    "voisin",
+    "médecin",
+    "enfant",
+    "jardin"
+   ]
+  },
+  {
+   "id": "oral_nasal",
+   "title": "beau / bon",
+   "symbols": ["o", "ɔ̃"],
+   "level": "A1",
+   "kind": "swap",
+   "tip": "Pinch your nose: beau should not change, bon should.",
+   "pairs": [
+    ["beau", "bon"],
+    ["mot", "mon"],
+    ["pot", "pont"],
+    ["seau", "son"],
+    ["faux", "fond"]
+   ],
+   "sentences": [
+    {
+     "level": "A1",
+     "text": "C'est un beau gâteau et il est bon."
+    },
+    {
+     "level": "A2",
+     "text": "Mon bureau est au bout du pont."
+    },
+    {
+     "level": "B1",
+     "text": "Au fond du couloir, il y a un grand tableau."
+    },
+    {
+     "level": "B2",
+     "text": "Bon nombre d'animaux ont trop chaud en ville."
+    }
+   ],
+   "use": [
+    "bureau",
+    "gâteau",
+    "pont",
+    "maison",
+    "chaud"
+   ]
+  },
+  {
+   "id": "eu_o",
+   "title": "peu / peau",
+   "symbols": ["ø", "o"],
+   "level": "A2",
+   "kind": "swap",
+   "tip": "Say 'ay' as in day, freeze the tongue and round the lips: that is peu.",
+   "pairs": [
+    ["peu", "peau"],
+    ["feu", "faux"],
+    ["nœud", "nos"],
+    ["ceux", "seau"],
+    ["eux", "eau"]
+   ],
+   "sentences": [
+    {
+     "level": "A1",
+     "text": "Je veux deux gâteaux."
+    },
+    {
+     "level": "A2",
+     "text": "Il fait un peu trop chaud pour eux."
+    },
+    {
+     "level": "B1",
+     "text": "Ce monsieur est peut-être heureux, mais il ne le dit pas."
+    },
+    {
+     "level": "B2",
+     "text": "Mieux vaut un peu de repos que deux semaines de stress."
+    }
+   ],
+   "use": [
+    "deux",
+    "je veux",
+    "un peu",
+    "heureux",
+    "mieux"
+   ]
+  },
+  {
+   "id": "r_l",
+   "title": "rond / long",
+   "symbols": ["ʁ", "l"],
+   "level": "A1",
+   "kind": "swap",
+   "tip": "The French r is made at the back, like clearing your throat very gently. The tongue tip stays down behind the lower teeth.",
+   "pairs": [
+    ["rond", "long"],
+    ["rang", "lent"],
+    ["riz", "lit"],
+    ["rue", "lu"],
+    ["roue", "loup"],
+    ["bar", "bal"],
+    ["père", "pelle"]
+   ],
+   "sentences": [
+    {
+     "level": "A1",
+     "text": "Je voudrais du riz et une bière."
+    },
+    {
+     "level": "A2",
+     "text": "Prenez la première rue à droite."
+    },
+    {
+     "level": "B1",
+     "text": "Mon frère a réparé la porte hier soir."
+    },
+    {
+     "level": "B2",
+     "text": "La grève a retardé le retour des travailleurs."
+    }
+   ],
+   "use": [
+    "gare",
+    "rendez-vous",
+    "retard",
+    "trois",
+    "travail"
+   ]
+  },
+  {
+   "id": "s_z",
+   "title": "poisson / poison",
+   "symbols": ["s", "z"],
+   "level": "A2",
+   "kind": "swap",
+   "tip": "Touch your throat: it buzzes for poison and not for poisson. Between two vowels, one s buzzes and two do not.",
+   "pairs": [
+    ["poisson", "poison"],
+    ["coussin", "cousin"],
+    ["douce", "douze"],
+    ["basse", "base"],
+    ["russe", "ruse"]
+   ],
+   "sentences": [
+    {
+     "level": "A1",
+     "text": "Ils ont douze ans. Ils sont douze."
+    },
+    {
+     "level": "A2",
+     "text": "Mon cousin choisit le poisson."
+    },
+    {
+     "level": "B1",
+     "text": "La cuisine est basse mais assez spacieuse."
+    },
+    {
+     "level": "B2",
+     "text": "Ils ont proposé six solutions, ils sont désolés."
+    }
+   ],
+   "use": [
+    "ils ont",
+    "ils sont",
+    "cuisine",
+    "choisir",
+    "dessert"
+   ]
+  },
+  {
+   "id": "ch_j",
+   "title": "bouche / bouge",
+   "symbols": ["ʃ", "ʒ"],
+   "level": "A2",
+   "kind": "swap",
+   "tip": "Same mouth shape, but j buzzes. Do not add a d in front: jour, not 'djour'.",
+   "pairs": [
+    ["bouche", "bouge"],
+    ["cache", "cage"],
+    ["choux", "joue"],
+    ["marche", "marge"],
+    ["boucher", "bouger"],
+    ["chez", "j'ai"]
+   ],
+   "sentences": [
+    {
+     "level": "A1",
+     "text": "J'ai mangé chez Jeanne."
+    },
+    {
+     "level": "A2",
+     "text": "Je cherche un jean orange, pas trop cher."
+    },
+    {
+     "level": "B1",
+     "text": "Le boucher du marché a toujours changé ses prix le jeudi."
+    },
+    {
+     "level": "B2",
+     "text": "Chacun jugera, mais j'ai changé d'avis."
+    }
+   ],
+   "use": [
+    "jour",
+    "manger",
+    "marché",
+    "chaque",
+    "voyage"
+   ]
+  },
+  {
+   "id": "v_b",
+   "title": "vin / bain",
+   "symbols": ["v", "b"],
+   "level": "A1",
+   "kind": "swap",
+   "tip": "For v, the top teeth touch the lower lip and the air keeps flowing. For b, both lips close.",
+   "pairs": [
+    ["vin", "bain"],
+    ["vent", "banc"],
+    ["vol", "bol"],
+    ["vont", "bon"],
+    ["veau", "beau"],
+    ["livre", "libre"]
+   ],
+   "sentences": [
+    {
+     "level": "A1",
+     "text": "Vous voulez un verre de vin blanc ?"
+    },
+    {
+     "level": "A2",
+     "text": "Le bus va vers la vieille ville."
+    },
+    {
+     "level": "B1",
+     "text": "Vos voisins ont bien vendu leur voiture ?"
+    },
+    {
+     "level": "B2",
+     "text": "Vivre en ville vaut-il vraiment le prix ?"
+    }
+   ],
+   "use": [
+    "vélo",
+    "ville",
+    "voiture",
+    "bientôt",
+    "bonjour"
+   ]
+  },
+  {
+   "id": "final_consonant",
+   "title": "petit / petite",
+   "symbols": ["", "t"],
+   "level": "A1",
+   "kind": "add",
+   "tip": "Most final consonants are silent. When there is an e after it, you hear the consonant. This is often the only clue to he or she.",
+   "pairs": [
+    ["petit", "petite"],
+    ["vert", "verte"],
+    ["froid", "froide"],
+    ["grand", "grande"],
+    ["gros", "grosse"],
+    ["tout", "toute"]
+   ],
+   "sentences": [
+    {
+     "level": "A1",
+     "text": "Un petit café et une petite tarte."
+    },
+    {
+     "level": "A2",
+     "text": "Le salon est grand, la chambre est grande aussi."
+    },
+    {
+     "level": "B1",
+     "text": "Ma soupe est froide et mon plat est froid."
+    },
+    {
+     "level": "B2",
+     "text": "Toutes les petites communes sont inquiètes, tous les élus aussi."
+    }
+   ],
+   "use": [
+    "petit",
+    "petite",
+    "grande",
+    "ouverte",
+    "froid"
+   ]
+  },
+  {
+   "id": "linking",
+   "title": "les amis: linking words",
+   "symbols": [],
+   "level": "A2",
+   "kind": "say_only",
+   "tip": "Join a normally silent consonant to a following vowel: les‿amis, un‿ami, vous‿avez. Never link after et, or before a word such as haricots or héros.",
+   "pairs": [
+    ["les amis", "les haricots"],
+    ["un ami", "un héros"]
+   ],
+   "sentences": [
+    {
+     "level": "A1",
+     "text": "Vous avez un ami ?"
+    },
+    {
+     "level": "A2",
+     "text": "Mes amis arrivent dans une heure."
+    },
+    {
+     "level": "B1",
+     "text": "Nous avons acheté des haricots et des oranges."
+    },
+    {
+     "level": "B2",
+     "text": "C'est un grand homme, et elle est en avance sur les autres."
+    }
+   ],
+   "use": [
+    "nous avons",
+    "chez eux",
+    "très intéressant",
+    "en été"
+   ]
+  },
+  {
+   "id": "rhythm",
+   "title": "even beats, stress at the end",
+   "symbols": [],
+   "level": "B1",
+   "kind": "say_only",
+   "tip": "Give every syllable the same weight and lengthen only the last one of each group. Tap the table: the taps should be even.",
+   "pairs": [
+    ["photo", "photographie"],
+    ["important", "importante"]
+   ],
+   "sentences": [
+    {
+     "level": "A1",
+     "text": "Bonjour madame, je voudrais un café."
+    },
+    {
+     "level": "A2",
+     "text": "Samedi matin, je vais au marché avec ma sœur."
+    },
+    {
+     "level": "B1",
+     "text": "Quand il fait beau, on déjeune dans le jardin."
+    },
+    {
+     "level": "B2",
+     "text": "Ce qui me frappe, c'est la patience des voyageurs."
+    }
+   ],
+   "use": [
+    "absolument",
+    "la semaine dernière",
+    "à mon avis"
+   ]
+  }
+ ]
+}
